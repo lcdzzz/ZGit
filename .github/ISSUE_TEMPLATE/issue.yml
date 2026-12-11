@@ -1,20 +1,21 @@
 name: New issue
-description: A generic issue
+description: Report a bug, memory/performance issue, or feature request
 body:
   - type: markdown
     attributes:
-      # this notice is needed because rebased seems to be quite popular in china and i dont speak chinese
       value: |
-        > [!IMPORTANT]
-        > I only speak English so please use English when opening issues on this project. If you aren't fluent in English, please use a translation tool if possible.
-        
-        > [!NOTE]
-        > I would prefer to make minimal changes to the platform to reduce the risk of unintended bugs or other complications when merging upstream, so if your bug or feature request affects the upstream IntelliJ platform, please find or open an issue on [YouTrack](https://youtrack.jetbrains.com).
-        > 
-        > You're free to open an upstream issue here if you believe it deserves extra attention, but please include a link to the YouTrack issue.
+        Both English and Chinese are welcome. / 欢迎使用中文或英文提交 Issue。
   - type: textarea
+    id: description
+    validations:
+      required: true
+    attributes:
+      label: Description / 问题描述
+      description: Describe the issue, memory/performance observation, or suggestion.
+  - type: textarea
+    id: environment
     validations:
       required: false
     attributes:
-      label: Description
-      description: A description of the issue
+      label: Environment / 环境信息
+      description: OS, architecture, commit/version, repository size, and observed memory usage (if applicable).

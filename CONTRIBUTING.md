@@ -1,36 +1,17 @@
 # Contributing
 
-## AI Code Policy
-
-This project does not accept any AI generated code.
-
-Please also refrain from unnecessarily padding out your issues, comments or PR descriptions using LLMs. Though you may use AI to assist with translations if you aren't fluent in English.
-
-If you are interested in the motivation behind this decision, [see here](https://detachhead.codeberg.page/workproperly/blog/2026/07/21/i-dont-like-ai/).
+Contributions to ZGit are welcome, especially work focused on profiling, reducing memory usage, pruning unnecessary platform overhead, and improving startup speed.
 
 ## Pull Requests
 
-You may have noticed that creating PRs in this repository is restricted to collaborators only. This is an intentional barrier to entry intended to reduce the number of vibe-coded PRs I have to deal with (see the AI policy above.)
-
-External contributions *are* still welcome! You just have to follow these steps:
-
-1. Ensure the change you want to make has an an open issue (if not, you may open one yourself)
-2. Comment on the issue, tag me (`@detachhead`), asking me to assign it to you (note that I may want to discuss the issue further with you first)
-3. Fork the repo and make your change **once the issue has been assigned to you**
-4. Comment on the issue again letting me know when your branch is ready, and I'll make the PR on your behalf.
-
-From there, the process is the same as it is in any other repo:
-- you'll still be able to push changes to your branch after the PR is created
-- the CI will still run against your changes
-- the merged commits will still be attributed to you (although it may make me a co-author)
-- I'll review your PR once it's ready
-
-> [!NOTE]
-> I am currently experimenting with this process so it's subject to change. If you have any questions, please open an issue.
+1. Open an issue or comment on an existing issue if the change is large or architectural.
+2. Fork the repository and create a feature branch from `master`.
+3. Keep changes focused and include build/test verification (and before/after memory numbers when optimizing performance).
+4. Open a pull request against `lcdzzz/ZGit`.
 
 ## Getting the Source Code
 
-This section will guide you through getting the project sources and help avoid common issues in Git config and other steps before opening it in the IDE.
+This section guides you through getting the project sources and setting up the build environment.
 
 ### Prerequisites
 
@@ -43,29 +24,21 @@ This section will guide you through getting the project sources and help avoid c
 
 ### Clone Main Repository
 
-Rebased is available from the [GitHub repository](https://github.com/detachhead/rebased).
-The **master** (_default_) branch contains the source code which is periodically merged with upstream, however Rebased tracks upstream IntelliJ Community releases in separate release branches. Releases are always published from the latest release branch instead of the master branch.
-[See below](#keeping-up-to-date-with-upstream) for more info.
+ZGit is hosted at [lcdzzz/ZGit](https://github.com/lcdzzz/ZGit).
 
-You can [clone this project](https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html#clone-from-GitHub) directly using IntelliJ IDEA.
-(see [Opening the IntelliJ IDEA Source Code in the IDE](#opening-the-intellij-idea-source-code-in-the-ide)).
-
-Alternatively, run the following commands in the terminal:
-   ```shell
-   git clone https://github.com/detachhead/rebased.git
-   cd rebased
-   ```
+```shell
+git clone --depth 1 https://github.com/lcdzzz/ZGit.git
+cd ZGit
+```
 
 > [!TIP]
-> - **For faster download**: If the complete repository history isn't needed,
-> create [shallow clone](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---depthdepth).
-> To download only the latest revision of the repository,  add `--depth 1` option after `clone`.
-> - Cloning in IntelliJ IDEA also supports creating shallow clone.
+> - **For faster download**: Use `--depth 1` for a shallow clone if you do not need the full IntelliJ Community git history.
+> - Cloning in IntelliJ IDEA also supports creating a shallow clone.
 
 ---
-## Building Rebased
+## Building ZGit
 
-These instructions will help you build Rebased from source code, which is the basis for IntelliJ Platform development.
+These instructions help you build ZGit from source code, which is based on Rebased and the IntelliJ Platform.
 
 > [!IMPORTANT]
 >
