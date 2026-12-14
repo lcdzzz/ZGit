@@ -1,0 +1,28 @@
+#pragma code_page(65001)
+101 ICON "ZGit.ico"
+1 24 "ZGit.manifest"
+1 VERSIONINFO
+FILEVERSION @NUMBERS@,0
+PRODUCTVERSION @NUMBERS@,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "ZGit\0"
+            VALUE "FileVersion", "@VERSION@\0"
+            VALUE "InternalName", "ZGit\0"
+            VALUE "OriginalFilename", "ZGit.exe\0"
+            VALUE "ProductName", "ZGit\0"
+            VALUE "ProductVersion", "@VERSION@\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
