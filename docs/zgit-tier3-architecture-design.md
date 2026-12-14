@@ -10,7 +10,7 @@
 ## 1. 背景、定位与验收基线
 
 ### 1.1 产品定位
-ZGit 源自 Rebased / IntelliJ IDEA Community 的独立 Git 客户端实践（见 [README.md](file:///Users/lanqi/zd_coding/ZGit/README.md)）：保留 IntelliJ 最核心的五大 Git 工作流（**Commit、Git Log、交互式 Rebase、三方合并冲突解决、代码级 Diff**），彻底脱离 JVM / Swing / VFS / PSI 底座，以原生架构实现数量级的内存与响应速度跃升。
+ZGit 源自 Rebased / IntelliJ IDEA Community 的独立 Git 客户端实践（见 [README.md](../README.md)）：保留 IntelliJ 最核心的五大 Git 工作流（**Commit、Git Log、交互式 Rebase、三方合并冲突解决、代码级 Diff**），彻底脱离 JVM / Swing / VFS / PSI 底座，以原生架构实现数量级的内存与响应速度跃升。
 
 ### 1.2 性能目标预算与测量口径（待 M0 原型实测校准冻结）
 

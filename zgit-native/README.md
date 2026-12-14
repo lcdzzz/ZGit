@@ -26,7 +26,7 @@ Use **Git path** before you trust a repository to change the selection for restr
 
 ## Use the app
 
-1. Open [ZGit.app](dist/ZGit.app). Press Command-O and select the root of a worktree.
+1. On macOS, follow the [build instructions](#build-and-test-on-macos). Open ZGit and press Command-O to select the root of a worktree.
 2. Review the branch history in restricted mode. Select **Trust repository** only for a repository you know.
 3. Press Command-K to open **Commit**. Select a file name to compare the two versions.
 4. Check a file to stage it. **Include all tracked** leaves new files out. Check new files separately.
@@ -215,11 +215,11 @@ Resolve deletion conflicts, symlinks and submodules in Git. Then refresh the app
 Use a recent stable Rust toolchain, Xcode and the macOS SDK. Run these commands from this directory.
 
 ```sh
-source env.sh
-ZGIT_DIST=build/port-verification ./verify.sh
+./package.sh
+open dist/ZGit.app
 ```
 
-Set `ZGIT_DIST` to keep the current files in `dist/`. Run `./package.sh` for packaging alone.
+Run `ZGIT_DIST=build/verification ./verify.sh` to verify a separate build and keep the current files in `dist/`.
 The verification script builds the app, checks the signature and mounts the disk image in read-only mode.
 It runs the editor test with the mounted executable. The benchmark reads the parent checkout.
 The memory test opens a separate app on the parent checkout for five seconds. It requires a macOS desktop.
