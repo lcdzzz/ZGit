@@ -1,8 +1,0 @@
-fun main() {
-    val action = fun() {
-        //do some stuff
-    }
-    foo(action)
-}
-
-fun foo(action: () -> Unit) {}

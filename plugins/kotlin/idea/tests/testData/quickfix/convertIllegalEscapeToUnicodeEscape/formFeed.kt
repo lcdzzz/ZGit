@@ -1,4 +1,0 @@
-// "Convert to unicode escape" "true"
-// K2_ERROR: ILLEGAL_ESCAPE
-val c = '<caret>\f'
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.quickfix.ConvertIllegalEscapeToUnicodeEscapeFix

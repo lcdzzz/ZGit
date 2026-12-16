@@ -1,5 +1,0 @@
-// COMPILER_ARGUMENTS: -XXLanguage:+FullValueClasses
-
-value class Box<T>(val value: T) {
-    fun copy(value: T = this.value): Box<T> = Box<T>(value)
-}

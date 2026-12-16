@@ -1,7 +1,0 @@
-root = true
-
-[*]
-charset = utf-8
-
-[*.txt]
-charset = unset

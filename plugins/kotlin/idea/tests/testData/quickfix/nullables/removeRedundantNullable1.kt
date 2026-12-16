@@ -1,6 +1,0 @@
-// "Remove redundant '?'" "true"
-fun main(args : Array<String>) {
-    val x : Boolean??<caret> = null
-}
-
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.quickfix.RemoveNullableFix

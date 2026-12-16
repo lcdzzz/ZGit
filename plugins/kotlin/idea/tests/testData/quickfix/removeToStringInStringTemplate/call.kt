@@ -1,6 +1,0 @@
-// "Remove 'toString()' call" "true"
-
-operator fun Any.invoke() = this
-
-fun foo(arg: Any) = "${arg().<caret>toString()}"
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.codeInsight.inspections.RemoveToStringInStringTemplateInspection$createQuickFix$1

@@ -66,6 +66,6 @@ See the [preview limits](zgit-native/README.md#preview-limits), [keyboard shortc
 
 ## Credits and license
 
-This repository started as a fork of [Rebased](https://github.com/DetachHead/rebased) by [@DetachHead](https://github.com/DetachHead). It retains the upstream IntelliJ Platform source. You can build the native app in [`zgit-native/`](zgit-native/) independently.
+This repository started as a fork of [Rebased](https://github.com/DetachHead/rebased) by [@DetachHead](https://github.com/DetachHead). The [`zgit-native/`](zgit-native/) directory contains the source, tests and build scripts for 0.8.4. The Git history retains the upstream IntelliJ Platform source.
 
 We thank [@obiscr for the earlier work](https://github.com/obiscr/intellij-community) and JetBrains for [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community). See [LICENSE.txt](LICENSE.txt) and [NOTICE.txt](NOTICE.txt) for the terms and notices.

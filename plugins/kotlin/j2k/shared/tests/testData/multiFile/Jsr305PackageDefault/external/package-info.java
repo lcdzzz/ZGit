@@ -1,2 +1,0 @@
-@anno.NonnullByDefault
-package test;

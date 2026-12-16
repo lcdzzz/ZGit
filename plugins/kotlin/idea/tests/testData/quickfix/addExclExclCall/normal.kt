@@ -1,7 +1,0 @@
-// "Add non-null asserted (a!!) call" "true"
-// K2_ERROR: UNSAFE_CALL
-
-fun foo(a: String?) {
-    a<caret>.length
-}
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.quickfix.AddExclExclCallFix

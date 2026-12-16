@@ -1,5 +1,0 @@
-// "Add 'crossinline' to parameter 'x'" "true"
-// K2_ERROR: INLINE_SUSPEND_FUNCTION_TYPE_UNSUPPORTED
-
-inline fun foo(<caret>x: suspend () -> Unit) {}
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.k2.codeinsight.fixes.AddInlineModifierFixFactories$AddInlineModifierFix

@@ -66,6 +66,6 @@ ZGit 的日常内存目标为 **150 MB**。超过目标时，应用会缩小历�
 
 ## 项目来源与致谢
 
-本仓库源自 [@DetachHead](https://github.com/DetachHead) 的 [Rebased](https://github.com/DetachHead/rebased)，保留了上游的 IntelliJ 平台源码。当前原生应用位于 [`zgit-native/`](zgit-native/)，可独立构建。
+本仓库源自 [@DetachHead](https://github.com/DetachHead) 的 [Rebased](https://github.com/DetachHead/rebased)。0.8.4 的源码、测试和打包脚本均在 [`zgit-native/`](zgit-native/) 目录中。上游 IntelliJ 平台源码可在 Git 历史中查阅。
 
 感谢 [@obiscr 的早期探索](https://github.com/obiscr/intellij-community) 和 JetBrains 的 [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community)。许可和版权声明见 [LICENSE.txt](LICENSE.txt) 与 [NOTICE.txt](NOTICE.txt)。

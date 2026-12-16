@@ -1,4 +1,0 @@
-// COMPILER_ARGUMENTS: -Xcontext-parameters
-fun test() {
-    println("no context used")
-}

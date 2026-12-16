@@ -1,7 +1,0 @@
-// "Import class 'KProperty'" "true"
-// WITH_STDLIB
-// K2_ERROR: UNRESOLVED_REFERENCE
-
-fun foo(x: <caret>KProperty<Int>) {}
-
-// FUS_QUICKFIX_NAME: org.jetbrains.kotlin.idea.k2.codeinsight.fixes.imprt.ImportQuickFix
